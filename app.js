@@ -1,0 +1,1 @@
+const dlg=document.querySelector('#lightbox');document.querySelectorAll('[data-zoom]').forEach(a=>a.addEventListener('click',e=>{if(!dlg.showModal)return;e.preventDefault();dlg.querySelector('img').src=a.href;dlg.showModal()}));dlg.querySelector('button').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
